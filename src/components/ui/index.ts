@@ -1,4 +1,4 @@
-/** NativeWind 4 UI components. */
+/** Uniwind UI components. */
 // Tailwind entry point: importing it once is what makes every `className`
 // resolve, so it lives with the adapter instead of the (stack-agnostic) root layout.
 import "@/global.css";

@@ -2,12 +2,19 @@
 
 A free Expo SDK 58 starter for iOS and Android with the stack already chosen: **Expo Router**, **NativeWind 4**
 (Tailwind 3), **TanStack Query** and **Zustand**. TypeScript, dark mode, nothing else.
-MIT licensed - this is v1.7.0 of `ready-native-free`, the free tier of [readynative.app](https://readynative.app).
+MIT licensed - this is v1.8.0 of `ready-native-free`, the free tier of [readynative.app](https://readynative.app).
+
+```bash
+bunx create-expo-app@latest my-app --template https://github.com/ReadyNative/ready-native-free
+cd my-app && bun run start   # press i / a, or scan the QR code with Expo Go
+```
+
+`create-expo-app` copies this repo, names the app and installs it. Prefer plain git?
 
 ```bash
 git clone https://github.com/ReadyNative/ready-native-free my-app && cd my-app
 bun install                  # npm / pnpm / yarn work too (delete bun.lock first)
-bun run start                # press i / a, or scan the QR code with Expo Go
+bun run start
 ```
 
 Everything here runs in Expo Go; no dev build, no accounts, no keys. `start` is
@@ -35,5 +42,12 @@ Everything here runs in Expo Go; no dev build, no accounts, no keys. `start` is
 | `src/lib`           | env, storage, the query client, small helpers                           |
 | `src/stores`        | Zustand stores                                                          |
 | `src/theme`         | Tokens, colour scheme, navigation theme                                 |
+
+## Need sign-in, payments or push?
+
+This tier is one fixed stack. [ReadyNative Starter and Pro](https://readynative.app/?utm_source=github&utm_medium=readme&utm_campaign=free)
+add a `setup` command that keeps only the modules you pick: Supabase, Clerk or Better Auth;
+RevenueCat or Adapty with a paywall; Expo push; PostHog and Sentry; iOS widgets; six languages;
+and a `doctor --store` check before you submit to the App Store and Google Play.
 
 Docs: https://readynative.app/docs/

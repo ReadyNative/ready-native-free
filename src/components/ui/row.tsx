@@ -78,8 +78,8 @@ export function Row({
     </>
   );
 
-  // A plain style array, not `className` or a `style` function: NativeWind's Pressable interop
-  // drops a function `style`, which left rows without padding or a row direction.
+  // A plain style array, not `className`: the layout comes from the space tokens, and the
+  // pressed state below swaps one background, identical across every `@/components/ui` stack.
   const layout = {
     flexDirection: "row",
     alignItems: "center",

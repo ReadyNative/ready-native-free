@@ -43,7 +43,7 @@ const ALIGN: Record<BoxAlign, FlexAlignType> = {
 
 /**
  * Token-typed layout View. Spacing/colour props resolve to inline styles
- * because NativeWind cannot generate `p-${n}` classes at runtime.
+ * because Tailwind cannot generate `p-${n}` classes at runtime.
  */
 export function Box({
   p,

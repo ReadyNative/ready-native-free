@@ -2,7 +2,7 @@
   "version": 1,
   "preset": null,
   "selection": {
-    "ui": "nativewind4",
+    "ui": "uniwind",
     "data": "react-query",
     "state": "zustand",
     "storage": "kv-store",
@@ -46,7 +46,7 @@
         }
       }
     },
-    "postSetup": ["Run `bun run start -- -c` once so Metro picks up the NativeWind transform."],
+    "postSetup": ["Run `bun run start -- -c` once so Metro picks up the Uniwind transformer."],
     "doctor": [],
     "privacy": {
       "dataSafety": []
