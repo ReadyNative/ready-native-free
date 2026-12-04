@@ -1,7 +1,6 @@
 # ReadyNative Free: an Expo boilerplate for React Native
 
-A free Expo SDK 58 starter for iOS and Android with the stack already chosen: **Expo Router**, **NativeWind 4**
-(Tailwind 3), **TanStack Query** and **Zustand**. TypeScript, dark mode, nothing else.
+A free Expo SDK 58 starter for iOS and Android with the stack already chosen: **Expo Router**, **Uniwind** (Tailwind CSS 4), **TanStack Query** and **Zustand**. TypeScript, dark mode, nothing else.
 MIT licensed - this is v1.8.0 of `ready-native-free`, the free tier of [readynative.app](https://readynative.app).
 
 ```bash
@@ -27,7 +26,7 @@ Everything here runs in Expo Go; no dev build, no accounts, no keys. `start` is
 | Piece      | What you get                                                                            |
 | ---------- | --------------------------------------------------------------------------------------- |
 | Navigation | Expo Router: tabs, a settings screen, typed routes, an error boundary                   |
-| UI         | NativeWind 4 + Tailwind 3, `src/components/ui` (Screen, Text, Button, Card, List, …)    |
+| UI         | Uniwind (Tailwind CSS 4), `src/components/ui` (Screen, Text, Button, Card, List, …)    |
 | Data       | TanStack Query with a typed fetch client (`src/lib/api/client.ts`, `src/lib/query.tsx`) |
 | State      | Zustand stores persisted through `src/lib/storage.ts` (expo-sqlite/kv-store)            |
 | Theme      | Design tokens in `src/theme/tokens.ts`, light / dark / system in the settings screen    |
@@ -38,7 +37,7 @@ Everything here runs in Expo Go; no dev build, no accounts, no keys. `start` is
 | ------------------- | ----------------------------------------------------------------------- |
 | `src/app`           | Routes - every file is a screen, `_layout.tsx` files are navigators     |
 | `src/screens`       | Screen bodies; routes stay thin and render one of these                 |
-| `src/components/ui` | The UI primitives, plain NativeWind components you own                  |
+| `src/components/ui` | The UI primitives, styled with Uniwind and yours to customize                  |
 | `src/lib`           | env, storage, the query client, small helpers                           |
 | `src/stores`        | Zustand stores                                                          |
 | `src/theme`         | Tokens, colour scheme, navigation theme                                 |
